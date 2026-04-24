@@ -1,0 +1,21 @@
+.main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(233, 184, 212);
+    height: 100vh;
+    width: 100%;
+}
+.main_container{
+    width: 100%;
+    height: 100%;
+    max-width: 1200px;
+    background-color: rgb(123, 152, 173);
+    display:grid;
+    grid-template-columns: 1fr 3fr 1fr;
+}
+.flex-center{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
