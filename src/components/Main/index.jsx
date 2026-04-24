@@ -7,19 +7,19 @@ function News(){
 }
 function About(){
     return(
-        <h1>Южный Федеральный университет</h1>
+        <h1>Southern Federal University</h1>
     )
 }
 function Contact(){
     return(
-        <h2>8 (918) 800 - 14 - 88</h2>
+        <h2>8 (918) 900 - 18 - 18</h2>
     )
 }
 export function Main(){
     return (
     <div class='main'>
         <div class = 'main_container'>
-            <section class ='flex-center'><img src = 'https://i.pinimg.com/736x/a0/19/e3/a019e36ae311ad6a6f86009cb1711936.jpg' width={200}></img></section>
+            <section class ='flex-center'><img src = 'https://i.pinimg.com/736x/47/16/c7/4716c79d00fc7b6650b89b2af9b741fa.jpg' width={200}></img></section>
             <article class = 'flex-center'>
                 <Routes>
                     <Route path='/news' element ={<News />} />
@@ -28,7 +28,7 @@ export function Main(){
                     <Route path='*' element ={<h3>404</h3>} />
                 </Routes>
             </article>
-            <aside class = 'flex-center'><h2>Kristina Chubarova</h2></aside>
+            <aside class = 'flex-center'><h2>Viktoria Sazhina</h2></aside>
         </div>
     </div>
     )
